@@ -19,7 +19,9 @@ permissions:
 
 env:
   TEST_ENV: production
-  ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
+  # The username is not sensitive, so it is a variable, not a secret. GitHub masks every
+  # occurrence of a secret value in logs, and masking the word "admin" garbled test names.
+  ADMIN_USERNAME: ${{ vars.ADMIN_USERNAME || 'admin' }}
   ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
 
 jobs:
