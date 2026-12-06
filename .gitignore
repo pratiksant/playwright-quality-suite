@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment (never commit real credentials)
+.env
+.env.*
+!.env.example
+
+# Playwright output
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.auth/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

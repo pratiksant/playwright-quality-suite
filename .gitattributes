@@ -1,0 +1,3 @@
+# Normalise line endings so Windows and Linux (CI) contributors produce identical diffs.
+* text=auto eol=lf
+*.png binary
